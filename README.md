@@ -5,16 +5,19 @@
 Hi, my name is Monica Muller!
 <br>
 <br>
-I enjoy solving problems, helping others, and always having more to learn. Shortly after graduating with my bachelor’s degree, I realized that my initial career choice was not the right fit for me. After speaking with others and exploring different industries, I found my way into Information Technology, where I quickly developed a strong interest in troubleshooting and supporting real-world systems due to its blend of problem-solving, structure, and real-world impact.
+I enjoy solving problems, helping others, and always having more to learn. Shortly after graduating with my bachelor’s degree, I realized that my initial career choice was not the right fit for me. After speaking with others and exploring different industries, I found my way into Information Technology, where I quickly developed a strong interest in technical troubleshooting, systems, and problem-solving.
 <br>
 <br>
-I have gained hands-on technical experience while supporting users across a cloud-based platform. As a Client Support Specialist, I regularly troubleshoot and resolve software and system-related issues on mobile and desktop devices. I work directly with customers to guide them through technical issues, focusing on clear communication, empathy, and step-by-step problem resolution. I also collaborate with internal teams when needed to escalate complex issues, ensuring proper documentation and follow-through to resolution.
+My professional experience includes IT support, software support, and customer support, where I have gained hands-on experience troubleshooting software and system-related issues, investigating technical problems, documenting findings, and collaborating with internal teams to resolve more complex issues.
 <br>
 <br>
-As part of my continued development, I have earned the CompTIA A+, Network+, and Security+ certifications. Alongside my professional experience, I created this GitHub portfolio where I document hands-on technical labs and troubleshooting-focused projects I have completed to reinforce my skills and demonstrate practical problem-solving approaches.
+As part of my continued professional development, I have earned the CompTIA A+, Network+, and Security+ certifications. Alongside my professional experience, I created this GitHub portfolio to document my hands-on technical labs, exercises, and projects, reinforce my knowledge, and demonstrate the development of my technical skills over time.
 <br>
 <br>
-I’m excited to continue building my experience in technical support and to contribute to a role where I can help deliver reliable, high-quality support while continuing to learn and grow.
+I am currently expanding my knowledge of Linux, including command-line navigation, file and directory management, terminal-based text editing, and Bash fundamentals. I particularly enjoy exploring different ways to accomplish tasks, independently researching solutions, and finding opportunities to work more efficiently.
+<br>
+<br>
+I’m excited to continue developing my technical skills and pursue opportunities that allow me to work more closely with technology, systems, and technical troubleshooting while continuing to learn and grow.
 <br>
 <br>
 
