@@ -23,6 +23,7 @@ I’m excited to continue developing my technical skills and pursue opportunitie
 
 <h2>🐧 Linux</h2>
 
+- [Reference Guide: Shortcuts & History](https://github.com/MonicaMuller/linux_shortcuts_and_history)
 - [Deleting, Moving, & Copying](https://github.com/MonicaMuller/linux_rm_mv_cp_exercise)
 - [GNU Nano Text Editor](https://github.com/MonicaMuller/linux_nano_exercise)
 - [Making Files and Folders](https://github.com/MonicaMuller/linux_making_files_and_folders_exercise)
