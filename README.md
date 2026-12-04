@@ -23,6 +23,7 @@ I’m excited to continue developing my technical skills and pursue opportunitie
 
 <h2>🐧 Linux</h2>
 
+- [Piping](https://github.com/MonicaMuller/linux_piping_exercise)
 - [Redirection](https://github.com/MonicaMuller/linux_redirection_exercise)
 - [Working with Files](https://github.com/MonicaMuller/linux_working_with_files_exercise)
 - [Reference Guide: Shortcuts & History](https://github.com/MonicaMuller/linux_shortcuts_and_history)
