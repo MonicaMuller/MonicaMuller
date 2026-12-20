@@ -43,7 +43,7 @@ I’m excited to continue developing my technical skills and pursue opportunitie
 
 <h2>🖥️ Networking</h2>
 
-- [Inspecting Network Protocols (ICMP, SSH, DHCP, DNS, and RDP) with Wireshark](https://github.com/MonicaMuller/wireshark-network-protocols)
+- [Network Protocol Analysis & Connectivity Troubleshooting with Wireshark](https://github.com/MonicaMuller/wireshark-network-protocols)
 - [Observing the Effect of a VPN on IP Addressing](https://github.com/MonicaMuller/vpn-usage)
 <br>
 
